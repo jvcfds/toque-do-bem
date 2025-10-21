@@ -381,8 +381,8 @@ export default function App() {
             © {new Date().getFullYear()} Toque do Bem — Cada história é um novo toque de esperança.
           </p>
           <p className="text-sm text-slate-500">
-            Produzido por <span className="font-semibold text-slate-700">DUTRA QUANTUM</span>
-          </p>
+  Prótese produzida por <span className="font-semibold text-slate-700">DUTRA QUANTUM</span>
+</p>
         </div>
       </footer>
 
